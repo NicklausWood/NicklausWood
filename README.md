@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Nicklaus Wood
 
-<!--
-**NicklausWood/NicklausWood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Western Governors University
+based in the Greater Seattle area, with a growing interest in
+data engineering, cloud infrastructure, and analytics.
 
-Here are some ideas to get you started:
+Before pursuing computer science, I spent 10 years working in
+construction management, overseeing projects, coordinating
+teams, estimating costs, and managing daily operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in combining that experience with technology
+to solve real-world business problems.
+
+## Currently Learning
+
+- Python programming
+- SQL and relational database design
+- Git and GitHub
+- Data structures and algorithms
+
+## Areas of Interest
+
+- Data Engineering
+- Cloud Computing
+- Business Intelligence
+- Infrastructure and Automation
+
+## Technical Background
+
+| Category | Technologies |
+|----------|-------------|
+| Programming | Python |
+| Databases | SQL, MySQL |
+| Web Development | HTML, CSS |
+| Version Control | Git, GitHub |
+
+## Project Interests
+
+- Construction estimating and operations analytics
+- Interactive SQL learning applications
+- Automated data collection and reporting
+
+## Education
+
+**Western Governors University**
+
+B.S. Computer Science — In Progress
+
+## Career Goals
+
+I'm interested in internship opportunities where I can
+develop my technical skills, contribute to meaningful
+projects, and learn from experienced engineers.
